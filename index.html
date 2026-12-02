@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مدارس السويدي الرسمية للغات | ELSEWEDY Official Language School</title>
+  <meta name="description" content="مدارس السويدي الرسمية للغات (ELSEWEDY Official Language School) - إدارة ديرب نجم التعليمية، محافظة الشرقية. صرح تعليمي متميز تأسس عام 2001م ويخدم مركز ديرب نجم والقرى والعزب والكفور التابعة." />
+  <meta name="keywords" content="مدارس السويدي الرسمية للغات, ELSEWEDY Official Language School, ديرب نجم, الشرقية, إدارة ديرب نجم التعليمية, أول شارع البحر, هايبر المنار" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --primary-red: #c81d25;
+      --dark-red: #961118;
+      --dark-bg: #141414;
+      --surface-bg: #ffffff;
+      --soft-bg: #f7f5f2;
+      --text-main: #1f2428;
+      --text-muted: #555e68;
+      --border-color: #e4e0d8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Cairo', sans-serif;
+      background-color: var(--soft-bg);
+      color: var(--text-main);
+      line-height: 1.8;
+    }
+
+    .en-title {
+      font-family: 'Poppins', sans-serif;
+      direction: ltr;
+      letter-spacing: 0.3px;
+    }
+
+    header {
+      background-color: var(--surface-bg);
+      border-bottom: 3px solid var(--primary-red);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+    }
+
+    .nav-container {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text-main);
+    }
+
+    .brand img {
+      height: 58px;
+      width: auto;
+      object-fit: contain;
+      border-radius: 6px;
+    }
+
+    .brand-text strong {
+      display: block;
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--primary-red);
+      line-height: 1.3;
+    }
+
+    .brand-text .en-name {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--dark-bg);
+      line-height: 1.3;
+    }
+
+    .brand-text .sub-dept {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    nav {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--text-main);
+      font-weight: 700;
+      font-size: 0.92rem;
+      padding: 7px 14px;
+      border-radius: 8px;
+      transition: all 0.2s ease;
+    }
+
+    nav a:hover {
+      background-color: var(--primary-red);
+      color: #ffffff;
+    }
+
+    .hero {
+      position: relative;
+      min-height: 460px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #ffffff;
+      background-image: linear-gradient(rgba(18, 18, 18, 0.74), rgba(150, 17, 24, 0.78)), url('site-img.jpg');
+      background-size: cover;
+      background-position: center;
+      padding: 56px 20px;
+    }
+
+    .hero-content {
+      max-width: 840px;
+      background: rgba(20, 20, 20, 0.58);
+      backdrop-filter: blur(4px);
+      padding: 34px 28px;
+      border-radius: 16px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background-color: var(--primary-red);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.88rem;
+      padding: 4px 16px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.7rem, 4vw, 2.55rem);
+      font-weight: 800;
+      margin-bottom: 6px;
+      line-height: 1.3;
+    }
+
+    .hero .hero-en {
+      display: block;
+      font-size: clamp(1.05rem, 2.3vw, 1.45rem);
+      font-weight: 700;
+      color: #ffd6d8;
+      margin-bottom: 16px;
+    }
+
+    .hero p {
+      font-size: 1.05rem;
+      color: #f4f4f4;
+      margin-bottom: 24px;
+    }
+
+    .hero-actions {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      font-weight: 700;
+      padding: 11px 22px;
+      border-radius: 10px;
+      transition: transform 0.2s ease, background-color 0.2s ease;
+    }
+
+    .btn-primary {
+      background-color: var(--primary-red);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--dark-red);
+      transform: translateY(-2px);
+    }
+
+    .btn-light {
+      background-color: #ffffff;
+      color: var(--dark-bg);
+    }
+
+    .btn-light:hover {
+      background-color: #ececec;
+      transform: translateY(-2px);
+    }
+
+    section {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 56px 20px;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 34px;
+    }
+
+    .section-header h2 {
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: var(--dark-bg);
+      position: relative;
+      display: inline-block;
+      padding-bottom: 10px;
+    }
+
+    .section-header h2::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      right: 20%;
+      width: 60%;
+      height: 4px;
+      background-color: var(--primary-red);
+      border-radius: 4px;
+    }
+
+    .about-card {
+      background-color: var(--surface-bg);
+      border: 1px solid var(--border-color);
+      border-right: 6px solid var(--primary-red);
+      border-radius: 14px;
+      padding: 28px;
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.04);
+      font-size: 1.05rem;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 20px;
+    }
+
+    .info-box {
+      background-color: var(--surface-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 14px;
+      padding: 24px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
+    }
+
+    .info-box h3 {
+      color: var(--primary-red);
+      font-size: 1.15rem;
+      margin-bottom: 10px;
+      font-weight: 800;
+    }
+
+    .info-box p {
+      color: var(--text-muted);
+      font-size: 0.98rem;
+    }
+
+    .social-banner {
+      background: linear-gradient(135deg, #1b1b1b, #2f1113);
+      color: #ffffff;
+      border-radius: 16px;
+      padding: 32px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .social-banner h3 {
+      font-size: 1.35rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .social-banner p {
+      color: #e0e0e0;
+      font-size: 0.96rem;
+    }
+
+    footer {
+      background-color: var(--dark-bg);
+      color: #d4d4d4;
+      text-align: center;
+      padding: 26px 20px;
+      font-size: 0.92rem;
+      border-top: 4px solid var(--primary-red);
+    }
+
+    footer strong {
+      color: #ffffff;
+    }
+
+    @media (max-width: 640px) {
+      .hero {
+        min-height: 400px;
+      }
+      .hero-content {
+        padding: 24px 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="#top" class="brand">
+        <img src="logo.jpg" alt="شعار مدارس السويدي الرسمية للغات - ELSEWEDY Official Language School" />
+        <div class="brand-text">
+          <strong>مدارس السويدي الرسمية للغات</strong>
+          <span class="en-name en-title">ELSEWEDY Official Language School</span>
+          <span class="sub-dept">إدارة ديرب نجم التعليمية - الشرقية</span>
+        </div>
+      </a>
+      <nav>
+        <a href="#about">عن المدرسة</a>
+        <a href="#location">الموقع والعنوان</a>
+        <a href="#contact">التواصل</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" style="max-width: 100%;">
+      <div class="hero-content">
+        <span class="hero-badge">تأسست عام 2001م</span>
+        <h1>مدارس السويدي الرسمية للغات</h1>
+        <span class="hero-en en-title">ELSEWEDY Official Language School</span>
+        <p>صرح تعليمي متميز بإدارة ديرب نجم التعليمية بمحافظة الشرقية، يخدم مركز ديرب نجم والقرى والعزب والكفور التابعة.</p>
+        <div class="hero-actions">
+          <a href="#about" class="btn btn-primary">تعرف على المدرسة</a>
+          <a href="#contact" class="btn btn-light">صفحة فيسبوك الرسمية</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="section-header">
+        <h2>عن المدرسة</h2>
+      </div>
+      <div class="about-card">
+        <p>
+          <strong>مدارس السويدي الرسمية للغات (<span class="en-title">ELSEWEDY Official Language School</span>)</strong> صرح تعليمي متميز تأسس عام <strong>2001م</strong>، وتقع على مدخل جنوب غرب مدينة ديرب نجم بمحافظة الشرقية. وتُعد المدرسة الوحيدة والفريدة من نوعها في المركز، حيث تقدم خدماتها التعليمية لأبناء مركز ديرب نجم والقرى والعزب والكفور التابعة.
+        </p>
+      </div>
+    </section>
+
+    <section id="location">
+      <div class="section-header">
+        <h2>البيانات الإدارية والموقع</h2>
+      </div>
+      <div class="grid-3">
+        <div class="info-box">
+          <h3>التبعية الإدارية</h3>
+          <p>إدارة ديرب نجم التعليمية – محافظة الشرقية</p>
+        </div>
+        <div class="info-box">
+          <h3>العنوان</h3>
+          <p>أول شارع البحر، أمام هايبر المنار، على مدخل جنوب غرب مدينة ديرب نجم</p>
+        </div>
+        <div class="info-box">
+          <h3>النطاق الجغرافي</h3>
+          <p>تخدم مركز ديرب نجم وجميع القرى والعزب والكفور التابعة له منذ عام 2001م</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="social-banner">
+        <div>
+          <h3>تابع أخبار وأنشطة المدرسة</h3>
+          <p>صفحة فيسبوك الرسمية: <strong>مدارس السويدي الرسمية للغات</strong></p>
+        </div>
+        <a href="https://www.facebook.com/search/top?q=%D9%85%D8%AF%D8%A7%D8%B1%D8%B3%20%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%AF%D9%8A%20%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9%20%D9%84%D9%84%D9%84%D8%BA%D8%A7%D8%AA" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          الانتقال إلى فيسبوك
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>جميع الحقوق محفوظة &copy; 2026 <strong>مدارس السويدي الرسمية للغات | <span class="en-title">ELSEWEDY Official Language School</span></strong></p>
+    <p style="margin-top: 4px; font-size: 0.85rem;">إدارة ديرب نجم التعليمية – محافظة الشرقية</p>
+  </footer>
+
+</body>
+</html>
